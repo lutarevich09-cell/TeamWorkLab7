@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/clicker.css">
+
+    <title>Кликер</title>
+</head>
+<body>
+<header>
+    <a href="index.html">
+        <img src="images/clicker_logo_ru_1075x144.png"
+             id="logoimg" alt="Логотип">
+    </a>
+</header>
+
+<nav id="navigation">
+    <ul id="navlist">
+        <li class="navlistpoint fontanim">ИГРЫ
+            <ul id="navlistdrop">
+                <li class="fontanim"><a href="clicker.html">КЛИКЕР</a></li>
+                <li class="fontanim"><a href="bombs.html">СПИШИ У БЕЛОДЕДА</a></li>
+                <li class="fontanim"><a href="koleso.html">КОЛЕСО ФОРТУНЫ</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+<main>
+    <section class="game-panel">
+        <h1>КЛИКЕР</h1>
+        <p class="balance-caption">ТВОЙ БАЛАНС</p>
+        <div id="count">0</div>
+        <button id="clickButton" class="coin-button" type="button">
+            <img src="images/FITCOIN.gif" alt="FITCOIN">
+        </button>
+        <p class="click-hint">
+            Нажимай на монету, чтобы зарабатывать FITCOIN
+        </p>
+        <div class="stats">
+            <div class="stat-box">
+                <span>За клик</span>
+                <strong id="clickPowerValue">1</strong>
+            </div>
+            <div class="stat-box">
+                <span>Автокликер</span>
+                <strong id="autoPowerValue">0</strong>
+            </div>
+        </div>
+</section>
+<section class="upgrades-panel">
+    <h2>УЛУЧШЕНИЯ</h2>
+    <p class="panel-description">
+        Покупай улучшения за заработанные FITCOIN.
+    </p>
+    <div class="upgrade-card">
+        <h3>СИЛА НАЖАТИЯ</h3>
+        <p id="clickUpgradeDescription">
+            Уровень 1
+        </p>
+        <button class="upgrade-button" id="clickUpgradeButton">
+            УЛУЧШИТЬ · 10 000
+        </button>
+    </div>
+    <div class="upgrade-card">
+        <h3>АВТОКЛИКЕР</h3>
+        <p id="autoUpgradeDescription">
+            Уровень 0
+        </p>
+        <button class="upgrade-button" id="autoUpgradeButton">
+            КУПИТЬ · 10 000
+        </button>
+    </div>
+    <div class="upgrade-card">
+        <h3>СИЛА АВТОКЛИКЕРА</h3>
+        <p id="autoPowerDescription">
+            Уровень 0
+        </p>
+        <button class="upgrade-button" id="autoPowerUpgradeButton">
+            УЛУЧШИТЬ · 10 000
+        </button>
+    </div>
+    <p id="upgradeMessage"></p>
+</section>
+</main>
+<script src="js/jquery-4.1.0.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/player.js"></script>
+<script src="js/clicker.js"></script>
+</body>
+</html>
